@@ -23,7 +23,6 @@ jobs:
         with:
           name: octomatch
           path: dist
-  #build
 
   dev:
     name: Deploy Dev
